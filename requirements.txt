@@ -1,0 +1,7 @@
+fastapi
+torch
+torchvision
+torchaudio
+uvicorn[standard]
+python-multipart
+faster-whisper
